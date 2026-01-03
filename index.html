@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Across El Paso</title>
+    <meta name="description" content="Across El Paso - Real-time border crossing app for El Paso-Juárez. Get instant ETAs, traffic conditions, weather, and more.">
+    <meta name="keywords" content="El Paso, Juarez, border crossing, ETA, traffic, weather, navigation">
+    <title>Across El Paso - Navigate the Border Smarter</title>
     <style>
         * {
             margin: 0;
@@ -12,268 +14,417 @@
         }
         
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.6;
-            color: #333;
-            background: linear-gradient(135deg, #1fd88f 0%, #00b4a8 100%);
+            color: #1d1d1f;
+            background: #fff;
+            overflow-x: hidden;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #007AFF 0%, #0051D5 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"><path d="M0,0 Q300,80 600,40 T1200,60 L1200,120 L0,120 Z" fill="rgba(255,255,255,0.1)"/></svg>') no-repeat bottom;
+            background-size: cover;
+            opacity: 0.3;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            font-size: 3.5em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+        
+        .hero .tagline {
+            font-size: 1.5em;
+            font-weight: 300;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+        
+        .app-store-badge {
+            display: inline-block;
+            margin: 10px;
+        }
+        
+        .app-store-badge img {
+            height: 50px;
+            transition: transform 0.2s;
+        }
+        
+        .app-store-badge:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Features Section */
+        .features {
+            padding: 80px 20px;
+            background: #f5f5f7;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #1d1d1f;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2em;
+            color: #6e6e73;
+            margin-bottom: 60px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+        
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #1d1d1f;
+        }
+        
+        .feature-card p {
+            color: #6e6e73;
+            line-height: 1.6;
+        }
+        
+        /* Crossings Section */
+        .crossings {
+            padding: 80px 20px;
+            background: white;
+        }
+        
+        .crossing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .crossing-card {
+            background: linear-gradient(135deg, #f5f5f7 0%, #e8e8ed 100%);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid #e0e0e0;
+        }
+        
+        .crossing-card h3 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            color: #007AFF;
+        }
+        
+        .crossing-card .icon {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        
+        /* Why Section */
+        .why-section {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #34C759 0%, #30D158 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .why-section h2 {
+            font-size: 2.5em;
+            margin-bottom: 40px;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .benefit {
             padding: 20px;
         }
         
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: white;
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        }
-        
-        h1 {
-            color: #00b4a8;
-            margin-bottom: 10px;
-            font-size: 2.5em;
-        }
-        
-        h2 {
-            color: #1fd88f;
-            margin-top: 30px;
+        .benefit-icon {
+            font-size: 3em;
             margin-bottom: 15px;
-            font-size: 1.8em;
         }
         
-        h3 {
-            color: #555;
-            margin-top: 20px;
-            margin-bottom: 10px;
+        .benefit h3 {
             font-size: 1.3em;
+            margin-bottom: 10px;
         }
         
-        p, ul {
-            margin-bottom: 15px;
+        /* CTA Section */
+        .cta {
+            padding: 80px 20px;
+            background: #1d1d1f;
+            color: white;
+            text-align: center;
         }
         
-        ul {
-            padding-left: 30px;
+        .cta h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
         }
         
-        li {
-            margin-bottom: 8px;
+        .cta p {
+            font-size: 1.2em;
+            margin-bottom: 40px;
+            color: #a1a1a6;
         }
         
-        .meta {
-            color: #666;
-            font-size: 0.9em;
-            margin-bottom: 30px;
+        /* Footer */
+        footer {
+            background: #f5f5f7;
+            padding: 40px 20px;
+            text-align: center;
+            color: #6e6e73;
         }
         
-        .highlight {
-            background: #f0f9ff;
-            border-left: 4px solid #00b4a8;
-            padding: 15px;
+        .footer-links {
             margin: 20px 0;
         }
         
-        a {
-            color: #00b4a8;
+        .footer-links a {
+            color: #007AFF;
             text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
         }
         
-        a:hover {
+        .footer-links a:hover {
             text-decoration: underline;
         }
         
-        .footer {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 2px solid #eee;
-            text-align: center;
-            color: #666;
-            font-size: 0.9em;
-        }
-        
-        @media (max-width: 600px) {
-            .container {
-                padding: 20px;
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5em;
             }
             
-            h1 {
+            .hero .tagline {
+                font-size: 1.2em;
+            }
+            
+            .section-title {
                 font-size: 2em;
             }
             
-            h2 {
-                font-size: 1.5em;
+            .feature-grid,
+            .crossing-grid {
+                grid-template-columns: 1fr;
             }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Privacy Policy</h1>
-        <h2 style="color: #666; font-size: 1.2em; margin-top: 0;">Across El Paso</h2>
-        <div class="meta">
-            <strong>Last Updated:</strong> October 22, 2025<br>
-            <strong>Effective Date:</strong> October 22, 2025
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Across El Paso</h1>
+            <p class="tagline">Navigate the El Paso-Juárez Border Smarter</p>
+            <p style="font-size: 1.1em; margin-bottom: 30px;">Real-time ETAs, traffic conditions, and weather for all major border crossings</p>
+            
+            <!-- App Store Badge Placeholder -->
+            <div>
+                <a href="#" class="app-store-badge">
+                    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+                </a>
+            </div>
         </div>
-
-        <h2>Introduction</h2>
-        <p>Across El Paso ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application.</p>
-
-        <h2>Information We Collect</h2>
-
-        <h3>Location Data</h3>
-        <ul>
-            <li><strong>What:</strong> Your device's GPS coordinates</li>
-            <li><strong>When:</strong> Only when you use the app and have granted location permission</li>
-            <li><strong>How Used:</strong> To calculate travel times and distances to El Paso border crossings</li>
-            <li><strong>Storage:</strong> Processed locally on your device; not transmitted to our servers</li>
-            <li><strong>Third Parties:</strong> Shared with Apple Maps for route calculations</li>
-        </ul>
-
-        <h3>Calendar Data</h3>
-        <ul>
-            <li><strong>What:</strong> Your calendar events (optional)</li>
-            <li><strong>When:</strong> Only when you access the Calendar feature and grant permission</li>
-            <li><strong>How Used:</strong> To suggest optimal departure times for your events</li>
-            <li><strong>Storage:</strong> Accessed locally on your device; not transmitted or stored by us</li>
-            <li><strong>Third Parties:</strong> Not shared with anyone</li>
-        </ul>
-
-        <h3>Weather Data</h3>
-        <ul>
-            <li><strong>What:</strong> None - we don't collect weather data from you</li>
-            <li><strong>Source:</strong> We fetch weather information from Open-Meteo API for border crossing locations</li>
-            <li><strong>Privacy:</strong> Weather requests are anonymous and don't contain your personal information</li>
-        </ul>
-
-        <h3>Usage Information</h3>
-        <ul>
-            <li><strong>What:</strong> We do not collect analytics, crash reports, or usage statistics</li>
-            <li><strong>Tracking:</strong> We do not use tracking technologies or third-party analytics</li>
-        </ul>
-
-        <h2>How We Use Your Information</h2>
-        <p>Your location and calendar data are used solely to provide app functionality:</p>
-        <ol>
-            <li><strong>Location Services:</strong> Calculate accurate ETAs and distances to border crossings</li>
-            <li><strong>Calendar Integration:</strong> Suggest when to leave for your scheduled events</li>
-            <li><strong>Map Features:</strong> Show your position relative to border crossings</li>
-            <li><strong>Discover Features:</strong> Find nearby points of interest</li>
-        </ol>
-
-        <h2>Data Storage and Security</h2>
-        <ul>
-            <li><strong>Local Storage:</strong> All your data stays on your device</li>
-            <li><strong>No Cloud Storage:</strong> We do not store your data on our servers</li>
-            <li><strong>No User Accounts:</strong> The app doesn't require registration or login</li>
-            <li><strong>Encryption:</strong> Data transmitted for weather and maps uses HTTPS encryption</li>
-        </ul>
-
-        <h2>Third-Party Services</h2>
-        <p>We use the following third-party services:</p>
-
-        <h3>Apple Maps</h3>
-        <ul>
-            <li><strong>Purpose:</strong> Route calculations and map display</li>
-            <li><strong>Data Shared:</strong> Location coordinates for route requests</li>
-            <li><strong>Privacy Policy:</strong> <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></li>
-        </ul>
-
-        <h3>Open-Meteo Weather API</h3>
-        <ul>
-            <li><strong>Purpose:</strong> Weather information for border crossings</li>
-            <li><strong>Data Shared:</strong> Border crossing coordinates only (not your location)</li>
-            <li><strong>Privacy Policy:</strong> <a href="https://open-meteo.com/en/terms" target="_blank">https://open-meteo.com/en/terms</a></li>
-            <li><strong>Note:</strong> This is a free, public API requiring no API key</li>
-        </ul>
-
-        <h3>Apple EventKit</h3>
-        <ul>
-            <li><strong>Purpose:</strong> Reading calendar events (with your permission)</li>
-            <li><strong>Data Shared:</strong> None - we only read local calendar data</li>
-            <li><strong>Privacy Policy:</strong> Governed by iOS privacy settings</li>
-        </ul>
-
-        <h2>Your Privacy Rights</h2>
-        <p>You have complete control over your data:</p>
-
-        <h3>Location Permission</h3>
-        <ul>
-            <li><strong>Grant/Revoke:</strong> Settings → Privacy & Security → Location Services → Across El Paso</li>
-            <li><strong>Impact:</strong> ETA calculations won't work without location access</li>
-        </ul>
-
-        <h3>Calendar Permission</h3>
-        <ul>
-            <li><strong>Grant/Revoke:</strong> Settings → Privacy & Security → Calendars → Across El Paso</li>
-            <li><strong>Impact:</strong> Calendar integration features won't work</li>
-        </ul>
-
-        <h3>Notifications</h3>
-        <ul>
-            <li><strong>Grant/Revoke:</strong> Settings → Notifications → Across El Paso</li>
-            <li><strong>Impact:</strong> You won't receive border crossing time alerts</li>
-        </ul>
-
-        <h2>Children's Privacy</h2>
-        <p>Across El Paso is suitable for all ages (4+). We do not knowingly collect personal information from children. The app requests the same permissions for all users regardless of age.</p>
-
-        <h2>Data Retention</h2>
-        <ul>
-            <li><strong>Location Data:</strong> Not retained - only used in real-time for calculations</li>
-            <li><strong>Calendar Data:</strong> Not retained - only accessed when you open the Calendar view</li>
-            <li><strong>Weather Data:</strong> Cached for 30 seconds, then automatically deleted</li>
-            <li><strong>ETA Calculations:</strong> Cached for 30 seconds, then recalculated</li>
-        </ul>
-
-        <h2>Changes to Privacy Policy</h2>
-        <p>We may update this Privacy Policy from time to time. Changes will be posted:</p>
-        <ul>
-            <li>In the app (Help section)</li>
-            <li>On this website</li>
-            <li>With updated "Last Updated" date</li>
-        </ul>
-        <p>Continued use of the app after changes indicates acceptance of the updated policy.</p>
-
-        <h2>Data Deletion</h2>
-        <p>Since we don't collect or store your data on our servers, there's nothing for us to delete. To remove all app data from your device:</p>
-        <ol>
-            <li>Delete the Across El Paso app from your device</li>
-            <li>This removes all cached data, settings, and permissions</li>
-        </ol>
-
-        <h2>Contact Information</h2>
-        <p>If you have questions about this Privacy Policy or our privacy practices:</p>
-        <div class="highlight">
-            <strong>Developer:</strong> Ricardo Vara<br>
-            <strong>App:</strong> Across El Paso<br>
-            <strong>Support:</strong> <a href="mailto:support@acrosselpaso.com">support@acrosselpaso.com</a>
+    </section>
+    
+    <!-- Features Section -->
+    <section class="features">
+        <h2 class="section-title">Everything You Need</h2>
+        <p class="section-subtitle">Smart features designed to make your border crossing experience seamless</p>
+        
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⏱️</div>
+                <h3>Real-Time ETAs</h3>
+                <p>Get accurate travel times with live traffic data. Know exactly when you'll arrive at your chosen crossing.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🗺️</div>
+                <h3>Interactive Maps</h3>
+                <p>Visualize your route with detailed maps showing traffic conditions and multiple route options.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🌤️</div>
+                <h3>Weather Updates</h3>
+                <p>Check current weather conditions at each crossing to plan your trip accordingly.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🔍</div>
+                <h3>Discover Nearby</h3>
+                <p>Find restaurants, gas stations, hotels, and attractions near border crossings.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">📅</div>
+                <h3>Calendar Integration</h3>
+                <p>Smart departure time suggestions based on your calendar events and current traffic.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🔔</div>
+                <h3>Smart Notifications</h3>
+                <p>Get alerts when you're near a crossing with customizable time thresholds.</p>
+            </div>
         </div>
-        <p>For general privacy questions about iOS apps, visit: <a href="https://support.apple.com/privacy" target="_blank">https://support.apple.com/privacy</a></p>
-
-        <h2>Legal Basis for Processing (GDPR/CCPA)</h2>
-        <p>We process your information based on:</p>
-        <ul>
-            <li><strong>Consent:</strong> You explicitly grant location and calendar permissions</li>
-            <li><strong>Legitimate Interest:</strong> Providing border crossing information services</li>
-            <li><strong>No Sale of Data:</strong> We never sell your personal information</li>
-            <li><strong>Right to Access:</strong> You can access all your data in iOS Settings</li>
-            <li><strong>Right to Delete:</strong> Deleting the app removes all local data</li>
-        </ul>
-
-        <h2>Compliance</h2>
-        <p>This app complies with:</p>
-        <ul>
-            <li>Apple App Store Review Guidelines</li>
-            <li>iOS Privacy Requirements</li>
-            <li>GDPR (General Data Protection Regulation)</li>
-            <li>CCPA (California Consumer Privacy Act)</li>
-            <li>COPPA (Children's Online Privacy Protection Act)</li>
-        </ul>
-
-        <div class="footer">
-            <strong>By using Across El Paso, you agree to this Privacy Policy.</strong>
-            <p style="margin-top: 10px;">Version 1.0 • Effective October 22, 2025</p>
+    </section>
+    
+    <!-- Crossings Section -->
+    <section class="crossings">
+        <h2 class="section-title">Four Major Crossings</h2>
+        <p class="section-subtitle">Coverage for all primary El Paso-Juárez border crossings</p>
+        
+        <div class="crossing-grid">
+            <div class="crossing-card">
+                <div class="icon">🌉</div>
+                <h3>Bridge of Americas</h3>
+                <p>Major commercial and passenger crossing</p>
+            </div>
+            
+            <div class="crossing-card">
+                <div class="icon">🏛️</div>
+                <h3>Paso Del Norte</h3>
+                <p>Downtown crossing accessible from both sides</p>
+            </div>
+            
+            <div class="crossing-card">
+                <div class="icon">🤝</div>
+                <h3>Good Neighbor</h3>
+                <p>Pedestrian and vehicle crossing</p>
+            </div>
+            
+            <div class="crossing-card">
+                <div class="icon">🌊</div>
+                <h3>Ysleta</h3>
+                <p>Eastern crossing with easy access</p>
+            </div>
         </div>
-    </div>
+    </section>
+    
+    <!-- Why Section -->
+    <section class="why-section">
+        <h2>Why Choose Across El Paso?</h2>
+        
+        <div class="benefits-grid">
+            <div class="benefit">
+                <div class="benefit-icon">✓</div>
+                <h3>100% Free</h3>
+                <p>No subscriptions, no in-app purchases</p>
+            </div>
+            
+            <div class="benefit">
+                <div class="benefit-icon">🔒</div>
+                <h3>Privacy First</h3>
+                <p>Your data stays on your device</p>
+            </div>
+            
+            <div class="benefit">
+                <div class="benefit-icon">⚡</div>
+                <h3>Fast & Reliable</h3>
+                <p>Real-time updates every 30 seconds</p>
+            </div>
+            
+            <div class="benefit">
+                <div class="benefit-icon">📱</div>
+                <h3>Easy to Use</h3>
+                <p>Clean interface, no learning curve</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="cta">
+        <h2>Ready to Cross Smarter?</h2>
+        <p>Download Across El Paso today and never worry about border crossing times again</p>
+        
+        <a href="#" class="app-store-badge">
+            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+        </a>
+        
+        <div style="margin-top: 40px; color: #86868b;">
+            <p>✓ iOS 17.0 or later</p>
+            <p>✓ iPhone & iPad compatible</p>
+            <p>✓ No account required</p>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <p><strong>Across El Paso</strong></p>
+        <p>Navigate the El Paso-Juárez Border with Confidence</p>
+        
+        <div class="footer-links">
+            <a href="support.html">Support</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="mailto:unixrv392@gmail.com">Contact</a>
+        </div>
+        
+        <p style="margin-top: 30px; font-size: 0.9em;">
+            © 2025 Ricardo Vara. All rights reserved.<br>
+            Apple, the Apple logo, iPhone, and iPad are trademarks of Apple Inc.
+        </p>
+    </footer>
 </body>
 </html>

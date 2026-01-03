@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Across El Paso - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f7;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            min-height: 100vh;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0 20px;
+            border-bottom: 2px solid #007AFF;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            color: #007AFF;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.1em;
+        }
+        
+        .meta {
+            text-align: center;
+            color: #999;
+            margin: 20px 0;
+            font-size: 0.9em;
+        }
+        
+        .quick-links {
+            background: #f8f8f8;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .quick-links a {
+            display: inline-block;
+            margin: 5px 10px;
+            color: #007AFF;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .quick-links a:hover {
+            text-decoration: underline;
+        }
+        
+        h2 {
+            color: #007AFF;
+            margin: 40px 0 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 1.8em;
+        }
+        
+        h3 {
+            color: #333;
+            margin: 30px 0 15px;
+            font-size: 1.3em;
+        }
+        
+        p {
+            margin: 15px 0;
+        }
+        
+        ul, ol {
+            margin: 15px 0 15px 30px;
+        }
+        
+        li {
+            margin: 8px 0;
+        }
+        
+        .feature-list {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .feature-list li:before {
+            content: "✓ ";
+            color: #34C759;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        
+        .faq-item {
+            background: #f8f8f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .faq-question {
+            font-weight: 600;
+            color: #007AFF;
+            margin-bottom: 10px;
+        }
+        
+        .faq-answer {
+            color: #333;
+        }
+        
+        .troubleshooting-item {
+            border-left: 4px solid #FF9500;
+            padding-left: 15px;
+            margin: 20px 0;
+        }
+        
+        .problem {
+            font-weight: 600;
+            color: #FF3B30;
+        }
+        
+        .solution {
+            font-weight: 600;
+            color: #34C759;
+            margin-top: 10px;
+        }
+        
+        .contact-box {
+            background: #007AFF;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .contact-box h3 {
+            color: white;
+            margin-top: 0;
+        }
+        
+        .contact-box a {
+            color: white;
+            font-weight: bold;
+        }
+        
+        .privacy-badges {
+            background: #34C759;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .privacy-badges ul {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .privacy-badges li:before {
+            content: "✅ ";
+            margin-right: 8px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: #999;
+            border-top: 1px solid #e0e0e0;
+            margin-top: 50px;
+        }
+        
+        .emoji {
+            font-style: normal;
+        }
+        
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Across El Paso</h1>
+            <p class="subtitle">Support & Help Center</p>
+        </header>
+        
+        <div class="meta">
+            <strong>Developer:</strong> Ricardo Vara<br>
+            <strong>Last Updated:</strong> December 2, 2025
+        </div>
+        
+        <div class="quick-links">
+            <strong>Quick Links:</strong>
+            <a href="#faq">FAQ</a> •
+            <a href="#troubleshooting">Troubleshooting</a> •
+            <a href="#contact">Contact</a> •
+            <a href="privacy.html">Privacy Policy</a>
+        </div>
+        
+        <section>
+            <h2>About Across El Paso</h2>
+            <p>Across El Paso is a real-time border crossing app that helps you navigate the El Paso-Juárez border efficiently. Get instant travel times, traffic conditions, weather updates, and discover points of interest near border crossings.</p>
+            
+            <h3>Key Features</h3>
+            <ul class="feature-list">
+                <li><strong>Real-Time ETAs:</strong> Traffic-aware travel times to all major crossings</li>
+                <li><strong>Interactive Maps:</strong> Visual route planning with live traffic data</li>
+                <li><strong>Weather Updates:</strong> Current conditions at each crossing</li>
+                <li><strong>Discover:</strong> Find restaurants, gas stations, and attractions near crossings</li>
+                <li><strong>Calendar Integration:</strong> Smart departure time suggestions for your events</li>
+                <li><strong>Notifications:</strong> Customizable alerts when you're near crossings</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>Getting Started</h2>
+            
+            <h3>Requirements</h3>
+            <ul>
+                <li>iOS 17.0 or later</li>
+                <li>iPhone or iPad</li>
+                <li>Location Services enabled</li>
+                <li>Internet connection for map and weather data</li>
+            </ul>
+            
+            <h3>First Time Setup</h3>
+            <ol>
+                <li><strong>Download and Install</strong> - Download Across El Paso from the App Store</li>
+                <li><strong>Grant Location Permission</strong> - Tap "Allow While Using App" when prompted</li>
+                <li><strong>Start Using</strong> - Your location will be detected and available crossings displayed</li>
+            </ol>
+        </section>
+        
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">Q: Is the app free to use?</div>
+                <div class="faq-answer">A: Yes, Across El Paso is completely free with no in-app purchases or subscriptions.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Q: Which border crossings are supported?</div>
+                <div class="faq-answer">A: The app covers four major El Paso-Juárez crossings:
+                    <ul>
+                        <li>Bridge of Americas</li>
+                        <li>Paso Del Norte</li>
+                        <li>Good Neighbor</li>
+                        <li>Ysleta</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Q: Do you collect my personal data?</div>
+                <div class="faq-answer">A: No. All data processing happens locally on your device. We don't collect, store, or share your personal information. See our <a href="privacy.html">Privacy Policy</a> for details.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Q: How accurate are the ETA calculations?</div>
+                <div class="faq-answer">A: ETAs are calculated using Apple Maps with real-time traffic data. They reflect current road conditions and typical travel speeds. Border wait times may vary and are not separately calculated.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">Q: What do the traffic colors mean?</div>
+                <div class="faq-answer">
+                    <ul>
+                        <li><span class="emoji">🟢</span> <strong>Green (Good):</strong> Light traffic, normal speeds</li>
+                        <li><span class="emoji">🟡</span> <strong>Yellow (Moderate):</strong> Some congestion, slower speeds</li>
+                        <li><span class="emoji">🔴</span> <strong>Red (Heavy):</strong> Significant delays, heavy traffic</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section id="troubleshooting">
+            <h2>Troubleshooting</h2>
+            
+            <div class="troubleshooting-item">
+                <div class="problem">Problem: App shows "Getting your location..."</div>
+                <div class="solution">Solution:</div>
+                <ul>
+                    <li>Ensure Location Services are enabled in Settings</li>
+                    <li>Check that you have a GPS signal (try stepping outside)</li>
+                    <li>Verify you granted "While Using App" permission</li>
+                    <li>Restart the app</li>
+                </ul>
+            </div>
+            
+            <div class="troubleshooting-item">
+                <div class="problem">Problem: No ETAs are showing</div>
+                <div class="solution">Solution:</div>
+                <ul>
+                    <li>Check your internet connection</li>
+                    <li>Ensure Location Services are enabled</li>
+                    <li>Verify you're within a reasonable distance of El Paso</li>
+                    <li>Try force-closing and reopening the app</li>
+                </ul>
+            </div>
+            
+            <div class="troubleshooting-item">
+                <div class="problem">Problem: Notifications not working</div>
+                <div class="solution">Solution:</div>
+                <ul>
+                    <li>Enable notifications in Settings → Notifications → Across El Paso</li>
+                    <li>Configure notification settings in the app</li>
+                    <li>Ensure you're within range of the crossing</li>
+                    <li>Check your notification preferences for the selected crossing</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Privacy & Security</h2>
+            <div class="privacy-badges">
+                <p><strong>We take your privacy seriously. Across El Paso:</strong></p>
+                <ul>
+                    <li><strong>Does NOT collect personal data</strong></li>
+                    <li><strong>Does NOT track your usage</strong></li>
+                    <li><strong>Does NOT sell your information</strong></li>
+                    <li><strong>Does NOT require an account</strong></li>
+                    <li><strong>Processes all data locally on your device</strong></li>
+                </ul>
+                <p style="margin-top: 15px;">For complete privacy details, see our <a href="privacy.html" style="color: white; text-decoration: underline;">Privacy Policy</a>.</p>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <h2>Contact Support</h2>
+            <div class="contact-box">
+                <h3>Need Help?</h3>
+                <p>If you couldn't find an answer to your question, we're here to help!</p>
+                <p style="margin-top: 20px;">
+                    <strong>Developer:</strong> Ricardo Vara<br>
+                    <strong>Email:</strong> <a href="mailto:support@acrosselpaso.com">[Your support email]</a><br>
+                    <strong>Response Time:</strong> Within 2-3 business days
+                </p>
+            </div>
+            
+            <h3>Feature Requests</h3>
+            <p>Have an idea for improving Across El Paso? Send your suggestions with a brief description of the feature and how it would help you.</p>
+            
+            <h3>Bug Reports</h3>
+            <p>Found a bug? Please report it with:</p>
+            <ul>
+                <li>Description of the issue</li>
+                <li>Steps to reproduce</li>
+                <li>Your device model and iOS version</li>
+                <li>Screenshots if applicable</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>App Information</h2>
+            <ul>
+                <li><strong>Version:</strong> 1.0</li>
+                <li><strong>Category:</strong> Navigation</li>
+                <li><strong>Age Rating:</strong> 4+</li>
+                <li><strong>Languages:</strong> English, Spanish</li>
+                <li><strong>Developer:</strong> Ricardo Vara</li>
+                <li><strong>Compatibility:</strong> iOS 17.0 or later</li>
+            </ul>
+        </section>
+        
+        <footer>
+            <p><strong>Across El Paso</strong></p>
+            <p>© 2025 Ricardo Vara. All rights reserved.</p>
+            <p style="margin-top: 20px;">Last Updated: December 2, 2025</p>
+        </footer>
+    </div>
+</body>
+</html>
